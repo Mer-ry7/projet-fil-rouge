@@ -1,0 +1,362 @@
+/* ---------- HERO ---------- */
+#accueil {
+    position: relative;
+    overflow: hidden;
+    height: 560px;
+    padding: 80px var(--marge) 0;
+    color: white;
+    background: linear-gradient(90deg, var(--bleu-nuit), var(--vert));
+}
+
+/* les deux cercles doux en arriere-plan */
+#accueil::before,
+#accueil::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+#accueil::before {
+    width: 340px;
+    height: 340px;
+    top: 50px;
+    left: calc(50% + 340px);
+}
+
+#accueil::after {
+    width: 180px;
+    height: 180px;
+    top: 300px;
+    left: calc(50% + 290px);
+}
+
+#accueil .etiquette {
+    margin-bottom: 30px;
+}
+
+#accueil h1 {
+    margin-bottom: 26px;
+    font-size: 52px;
+    line-height: 62px;
+}
+
+#accueil h1 span {
+    color: #5eead4;
+}
+
+#accueil p {
+    max-width: 500px;
+    margin-bottom: 28px;
+    font-size: 18px;
+    color: #e2e8f0;
+}
+
+/* ---------- RECHERCHE ---------- */
+#recherche {
+    position: relative;
+    margin-top: -60px;
+    padding: 0 var(--marge);
+}
+
+#recherche .carte {
+    padding: 30px 35px 35px;
+}
+
+#recherche h2 {
+    font-size: 24px;
+}
+
+#recherche p {
+    margin: 4px 0 20px;
+    color: var(--gris);
+}
+
+.formulaire-recherche {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) 180px;
+    gap: 20px;
+    align-items: end;
+}
+
+.champ label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--bleu-nuit);
+}
+
+.champ input,
+.champ select {
+    width: 100%;
+    height: 48px;
+    padding: 0 12px;
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+}
+
+.formulaire-recherche button {
+    height: 48px;
+}
+
+/* ---------- ATOUTS ---------- */
+.atouts {
+    display: flex;
+    justify-content: space-around;
+    padding: 70px var(--marge) 60px;
+}
+
+.atout {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: var(--vert-clair);
+    border-radius: 50%;
+}
+
+.atout strong {
+    color: var(--bleu-nuit);
+    font-size: 17px;
+}
+
+.atout p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* ---------- LABORATOIRES ---------- */
+#laboratoires {
+    padding: 0 var(--marge) 76px;
+}
+
+.entete-section {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.entete-section h2,
+#comment-ca-marche h2 {
+    font-size: 34px;
+}
+
+.entete-section p {
+    color: var(--gris);
+}
+
+.carte-labo {
+    overflow: hidden;
+}
+
+.photo-labo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.sans-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--vert-clair);
+    color: var(--vert);
+}
+
+.infos-labo {
+    padding: 22px;
+}
+
+.localisation {
+    color: var(--vert);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.infos-labo h3 {
+    margin: 6px 0 4px;
+    color: var(--bleu-nuit);
+    font-size: 21px;
+}
+
+.adresse {
+    margin-bottom: 14px;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 30px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 50px;
+}
+
+.badge-oui {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.badge-non {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.boite-prix {
+    margin: 16px 0 14px;
+    padding: 14px 16px;
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+}
+
+.nom-analyse {
+    display: block;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.ligne-prix {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.ligne-prix strong {
+    color: var(--vert);
+    font-size: 26px;
+}
+
+.ligne-prix small {
+    padding-bottom: 6px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.details-btn {
+    display: block;
+    padding: 12px;
+    background: var(--bleu-nuit);
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.aucun-resultat {
+    grid-column: 1 / -1;
+    padding: 40px;
+    background: white;
+    border-radius: 14px;
+    text-align: center;
+    color: var(--gris);
+}
+
+/* ---------- COMMENT CA MARCHE ---------- */
+#comment-ca-marche {
+    padding: 30px var(--marge) 40px;
+    background: white;
+    text-align: center;
+}
+
+#comment-ca-marche .rangee {
+    margin-top: 30px;
+}
+
+.etape {
+    padding: 28px 20px;
+    background: var(--fond);
+    border: 1px solid var(--bordure);
+    border-radius: 14px;
+}
+
+.numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--vert);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.etape h3 {
+    margin: 14px 0 6px;
+    color: var(--bleu-nuit);
+    font-size: 20px;
+}
+
+.etape p {
+    color: var(--gris);
+}
+
+/* ---------- APPEL AUX LABORATOIRES ---------- */
+.appel-labo {
+    padding: 40px var(--marge) 60px;
+}
+
+.bandeau {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 140px;
+    padding: 0 50px;
+    background: linear-gradient(90deg, var(--bleu-nuit), var(--vert));
+    border-radius: 20px;
+    color: white;
+}
+
+.bandeau h2 {
+    color: white;
+    font-size: 28px;
+}
+
+.bandeau p {
+    color: #e2e8f0;
+}
+
+/* ---------- TELEPHONE ---------- */
+@media (max-width: 900px) {
+
+    .formulaire-recherche,
+    .rangee {
+        grid-template-columns: 1fr;
+    }
+
+    .atouts,
+    .entete-section,
+    .bandeau {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .bandeau {
+        height: auto;
+        padding: 30px;
+    }
+
+    #accueil {
+        height: auto;
+        padding-bottom: 100px;
+    }
+
+    #accueil h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+}

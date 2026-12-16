@@ -1,0 +1,10 @@
+[
+  { "id": 1,  "nom": "Blood count (CBC)" },
+  { "id": 2,  "nom": "Glucose (fasting)" },
+  { "id": 3,  "nom": "HbA1c" },
+  { "id": 4,  "nom": "Thyroid profile (TSH)" },
+  { "id": 5,  "nom": "Lipid profile" },
+  { "id": 6,  "nom": "Vitamin D" },
+  { "id": 7,  "nom": "Urine analysis" },
+  { "id": 8,  "nom": "Ferritin" }
+]

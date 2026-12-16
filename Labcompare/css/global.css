@@ -1,0 +1,89 @@
+
+:root {
+    --vert: #0f766e;
+    --vert-clair: #ccfbf1;
+    --bleu-nuit: #0f2a43;
+    --texte: #334155;
+    --gris: #64748b;
+    --bordure: #e2e8f0;
+    --fond: #f8fafc;
+    /* marge gauche et droite : le contenu fait 1210px de large au maximum */
+    --marge: max(20px, calc((100% - 1210px) / 2));
+}
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    line-height: 1.5;
+}
+a { 
+    text-decoration: none; 
+    color: inherit; 
+}
+img { 
+    display: block; 
+}
+button, input, select { 
+    font-family: inherit; 
+    font-size: 15px; 
+}
+h2 { 
+    color: var(--bleu-nuit); 
+}
+/* ---------- BOUTONS ---------- */
+.bouton-principal,
+.bouton-secondaire,
+.bouton-blanc {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+}
+.bouton-principal { 
+    background: var(--vert); 
+    color: white; 
+}
+.bouton-secondaire { 
+    border-color: var(--vert); 
+    color: var(--vert); 
+}
+.bouton-blanc { 
+    background: white; 
+    color: var(--bleu-nuit); 
+}
+.grand { 
+    padding: 13px 38px; 
+    font-size: 16px; 
+}
+/* ---------- CARTES ET RANGEES ---------- */
+.carte { 
+    background: white; 
+    border-radius: 14px; 
+    box-shadow: 0 8px 28px rgba(15, 42, 67, 0.12); 
+}
+/* 3 elements cote a cote */
+.rangee { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 35px; 
+}
+.etiquette {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 5px 20px;
+    background: var(--vert-clair);
+    color: var(--vert);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 50px;
+}

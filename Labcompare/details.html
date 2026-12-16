@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratoire Al Amal | LabCompare</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/en-tete.css">
+    <link rel="stylesheet" href="css/details.css">
+    <link rel="stylesheet" href="css/pied-de-page.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.php" class="logo">Lab<span>Compare</span></a>
+        <nav>
+            <a href="index.php">Home</a>
+            <a href="index.php#laboratoires" class="actif">Laboratories</a>
+            <a href="#">Compare</a>
+            <a href="index.php#comment-ca-marche">How it works</a>
+            <a href="#" class="lien-labo">For laboratories</a>
+        </nav>
+        <div class="boutons-header">
+            <a href="#" class="bouton-secondaire">Log in</a>
+            <a href="#" class="bouton-principal">Sign up</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== LAB HEADER ========== -->
+        <section id="entete-labo">
+            <p class="fil-ariane">
+                <a href="index.php">Home</a> / <a href="index.php#laboratoires">Search results</a> /
+                <strong>Laboratoire Al Amal</strong>
+            </p>
+
+            <h1>Laboratoire Al Amal</h1>
+            <p class="adresse-labo">12 Rue de Fès, Malabata, Tanger</p>
+
+            <div class="badges">
+                <span class="badge badge-bleu">Verified</span>
+                <span class="badge badge-ambre">ISO 9001</span>
+                <span class="badge badge-oui">Home collection</span>
+                <span class="badge badge-blanc">● Open now · until 20:00</span>
+            </div>
+
+            <div class="boutons-labo">
+                <a href="#" class="bouton-blanc">Request appointment</a>
+                <a href="tel:+212539000000" class="bouton-contour">Call the laboratory</a>
+                <a href="https://wa.me/212600000000" class="bouton-contour">WhatsApp</a>
+            </div>
+
+            <div class="photo-entete"></div>
+        </section>
+
+
+        <!-- ========== KEY NUMBERS ========== -->
+        <section class="chiffres">
+            <div class="carte">
+
+                <div class="chiffre">
+                    <span class="icone">
+                        <svg viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="2" /></svg>
+                    </span>
+                    <div>
+                        <strong>48</strong>
+                        <small>Tests available</small>
+                    </div>
+                </div>
+
+                <div class="chiffre">
+                    <span class="icone">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><polyline points="12,6 12,12 17,15" /></svg>
+                    </span>
+                    <div>
+                        <strong>Same day</strong>
+                        <small>Usual report time</small>
+                    </div>
+                </div>
+
+                <div class="chiffre">
+                    <span class="icone">
+                        <svg viewBox="0 0 24 24"><polyline points="4,12 10,18 20,6" /></svg>
+                    </span>
+                    <div>
+                        <strong>2 days ago</strong>
+                        <small>Last price update</small>
+                    </div>
+                </div>
+
+                <div class="chiffre">
+                    <span class="icone">
+                        <svg viewBox="0 0 24 24"><path d="M3 12 L12 3 L21 12 V21 H3 Z" /></svg>
+                    </span>
+                    <div>
+                        <strong>5 areas</strong>
+                        <small>Home collection</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ========== CONTENT: 2 COLUMNS ========== -->
+        <div class="contenu">
+
+            <!-- ----- Left column ----- -->
+            <div class="colonne-gauche">
+
+                <nav class="onglets">
+                    <a href="#apercu" class="actif">Overview</a>
+                    <a href="#prix">Tests and prices</a>
+                    <a href="#horaires">Opening hours</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <div class="galerie" id="apercu">
+                    <div class="photo photo-principale"></div>
+                    <div class="photo photo-2"></div>
+                    <div class="photo photo-3"></div>
+                </div>
+
+                <div class="carte bloc">
+                    <h2>About the laboratory</h2>
+                    <p>
+                        Laboratoire Al Amal offers blood, hormone and microbiology tests with fast and reliable
+                        results. Prices are confirmed directly by the laboratory and updated whenever they change.
+                    </p>
+
+                    <div class="points-forts">
+                        <div class="point">
+                            <span class="ok">✓</span>
+                            <div><strong>ISO 9001 certified</strong><small>Recognized quality standard</small></div>
+                        </div>
+                        <div class="point">
+                            <span class="ok">✓</span>
+                            <div><strong>Home collection</strong><small>Malabata, Centre-ville, Iberia</small></div>
+                        </div>
+                        <div class="point">
+                            <span class="ok">✓</span>
+                            <div><strong>Results in 24 hours</strong><small>Same day for most tests</small></div>
+                        </div>
+                        <div class="point">
+                            <span class="ok">✓</span>
+                            <div><strong>Easy booking</strong><small>Phone, WhatsApp or email</small></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carte bloc" id="prix">
+                    <div class="titre-bloc">
+                        <h2>Tests and prices</h2>
+                        <span class="confirme">Prices confirmed by the laboratory</span>
+                    </div>
+
+                    <div class="filtres">
+                        <a href="#prix" class="filtre actif">All</a>
+                        <a href="#prix" class="filtre">Blood</a>
+                        <a href="#prix" class="filtre">Hormones</a>
+                        <a href="#prix" class="filtre">Vitamins</a>
+                        <a href="#prix" class="filtre">Urine</a>
+                    </div>
+
+                    <input type="text" class="recherche" placeholder="Search a test...">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Test</th>
+                                <th>Price</th>
+                                <th>Report time</th>
+                                <th>Last update</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Blood count (CBC)</strong>
+                                    <small class="moins-cher">Lowest price in Tanger</small>
+                                </td>
+                                <td class="prix">120.00 MAD</td>
+                                <td>Same day</td>
+                                <td>2 days ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Glucose (fasting)</strong></td>
+                                <td class="prix">40.00 MAD</td>
+                                <td>Same day</td>
+                                <td>2 days ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>HbA1c</strong></td>
+                                <td class="prix">160.00 MAD</td>
+                                <td>24 hours</td>
+                                <td>5 days ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Thyroid profile (TSH)</strong></td>
+                                <td class="prix">180.00 MAD</td>
+                                <td>24 hours</td>
+                                <td>5 days ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lipid profile</strong></td>
+                                <td class="prix">150.00 MAD</td>
+                                <td>Same day</td>
+                                <td>1 week ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vitamin D</strong></td>
+                                <td class="prix">320.00 MAD</td>
+                                <td>48 hours</td>
+                                <td>1 week ago</td>
+                                <td><a href="#" class="bouton-comparer">+ Compare</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <a href="#prix" class="voir-tout">Show all 48 tests</a>
+                </div>
+
+            </div>
+
+
+            <!-- ----- Right column ----- -->
+            <aside class="colonne-droite">
+
+                <div class="carte-reservation">
+                    <h2>Book your test</h2>
+                    <p>Send a request and the laboratory will confirm your time slot.</p>
+                    <select>
+                        <option>Choose a test</option>
+                        <option>Blood count (CBC)</option>
+                        <option>Glucose (fasting)</option>
+                        <option>HbA1c</option>
+                        <option>Thyroid profile (TSH)</option>
+                        <option>Lipid profile</option>
+                        <option>Vitamin D</option>
+                    </select>
+                    <a href="#" class="bouton-principal">Request appointment</a>
+                    <small>Free · No online payment</small>
+                </div>
+
+                <div class="carte bloc" id="horaires">
+                    <div class="titre-bloc">
+                        <h2>Opening hours</h2>
+                        <span class="badge badge-oui">Open now</span>
+                    </div>
+                    <ul class="horaires">
+                        <li class="aujourdhui"><span>Monday (today)</span><strong>07:30 – 20:00</strong></li>
+                        <li><span>Tuesday</span><strong>07:30 – 20:00</strong></li>
+                        <li><span>Wednesday</span><strong>07:30 – 20:00</strong></li>
+                        <li><span>Thursday</span><strong>07:30 – 20:00</strong></li>
+                        <li><span>Friday</span><strong>07:30 – 20:00</strong></li>
+                        <li><span>Saturday</span><strong>08:00 – 17:00</strong></li>
+                        <li><span>Sunday</span><strong class="ferme">Closed</strong></li>
+                    </ul>
+                </div>
+
+                <div class="carte bloc" id="contact">
+                    <h2>Contact</h2>
+
+                    <div class="ligne-contact">
+                        <span class="icone">
+                            <svg viewBox="0 0 24 24"><path d="M12 21 C12 21 5 15 5 10 A7 7 0 0 1 19 10 C19 15 12 21 12 21 Z" /></svg>
+                        </span>
+                        <div><small>Address</small><strong>12 Rue de Fès, Malabata</strong></div>
+                    </div>
+
+                    <div class="ligne-contact">
+                        <span class="icone">
+                            <svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="2" /></svg>
+                        </span>
+                        <div><small>Phone</small><strong>+212 5 39 00 00 00</strong></div>
+                    </div>
+
+                    <div class="ligne-contact">
+                        <span class="icone">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /></svg>
+                        </span>
+                        <div><small>WhatsApp</small><strong>+212 6 00 00 00 00</strong></div>
+                    </div>
+
+                    <div class="ligne-contact">
+                        <span class="icone">
+                            <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" /><polyline points="3,7 12,13 21,7" /></svg>
+                        </span>
+                        <div><small>Email</small><strong>contact@alamal-lab.ma</strong></div>
+                    </div>
+                </div>
+
+                <div class="plan">
+                    <span class="repere"></span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=12+Rue+de+Fès+Malabata+Tanger"
+                        target="_blank" class="bouton-blanc">Open in Google Maps</a>
+                </div>
+
+            </aside>
+
+        </div>
+
+
+        <!-- ========== NEARBY LABORATORIES ========== -->
+        <section id="proches">
+            <h2>Other laboratories nearby</h2>
+
+            <div class="rangee">
+
+                <article class="carte carte-proche">
+                    <span class="localisation">Tanger · Centre-ville</span>
+                    <h3>Laboratoire Atlas</h3>
+                    <span class="badge badge-non">Lab collection only</span>
+                    <span class="nom-analyse">Blood count (CBC)</span>
+                    <strong class="prix-proche">95.00 MAD</strong>
+                    <a href="details.html" class="lien-details">View details</a>
+                </article>
+
+                <article class="carte carte-proche">
+                    <span class="localisation">Tanger · Iberia</span>
+                    <h3>Laboratoire Tanja Santé</h3>
+                    <span class="badge badge-oui">Home collection</span>
+                    <span class="nom-analyse">Blood count (CBC)</span>
+                    <strong class="prix-proche">110.00 MAD</strong>
+                    <a href="details.html" class="lien-details">View details</a>
+                </article>
+
+                <article class="carte carte-proche">
+                    <span class="localisation">Tanger · Malabata</span>
+                    <h3>Laboratoire Salam</h3>
+                    <span class="badge badge-oui">Home collection</span>
+                    <span class="nom-analyse">Blood count (CBC)</span>
+                    <strong class="prix-proche">150.00 MAD</strong>
+                    <a href="details.html" class="lien-details">View details</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>LabCompare</h2>
+        <p>Find and compare medical laboratories in Tanger.</p>
+        <p class="liens-footer">Home &nbsp;·&nbsp; Laboratories &nbsp;·&nbsp; How it works &nbsp;·&nbsp; Log in</p>
+        <small>Prices are provided by the laboratories and may change. Confirm before booking.</small>
+        <small>&copy; 2026 LabCompare. All rights reserved.</small>
+    </footer>
+</body>
+
+</html>

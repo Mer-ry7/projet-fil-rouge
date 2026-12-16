@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "nom": "Laboratoire Al Amal",
+    "ville": "Tanger",
+    "quartier": "Malabata",
+    "adresse": "12 Rue de Fès, Tanger",
+    "image": "lab1.jpg",
+    "prelevement_domicile": true,
+    "prix": [
+      { "analyse_id": 1, "prix": 120, "date_maj": "2026-12-12" },
+      { "analyse_id": 2, "prix": 40,  "date_maj": "2026-12-12" },
+      { "analyse_id": 3, "prix": 160, "date_maj": "2026-12-09" },
+      { "analyse_id": 4, "prix": 180, "date_maj": "2026-12-09" },
+      { "analyse_id": 5, "prix": 150, "date_maj": "2026-12-07" },
+      { "analyse_id": 6, "prix": 320, "date_maj": "2026-11-02" }
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Laboratoire Atlas",
+    "ville": "Tanger",
+    "quartier": "Centre-ville",
+    "adresse": "45 Bd Pasteur, Tanger",
+    "image": "lab2.jpg",
+    "prelevement_domicile": false,
+    "prix": [
+      { "analyse_id": 1, "prix": 95,  "date_maj": "2026-12-07" },
+      { "analyse_id": 2, "prix": 35,  "date_maj": "2026-12-07" },
+      { "analyse_id": 5, "prix": 140, "date_maj": "2026-12-07" },
+      { "analyse_id": 7, "prix": 55,  "date_maj": "2026-12-01" }
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Laboratoire Tanja Santé",
+    "ville": "Tanger",
+    "quartier": "Iberia",
+    "adresse": "8 Av. Mohamed V, Tanger",
+    "image": "lab3.jpg",
+    "prelevement_domicile": true,
+    "prix": [
+      { "analyse_id": 1, "prix": 110, "date_maj": "2026-12-09" },
+      { "analyse_id": 2, "prix": 38,  "date_maj": "2026-12-09" },
+      { "analyse_id": 3, "prix": 150, "date_maj": "2026-12-09" },
+      { "analyse_id": 4, "prix": 170, "date_maj": "2026-12-05" },
+      { "analyse_id": 6, "prix": 300, "date_maj": "2026-12-05" },
+      { "analyse_id": 8, "prix": 125, "date_maj": "2026-12-05" }
+    ]
+  }
+]

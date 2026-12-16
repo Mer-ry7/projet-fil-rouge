@@ -1,0 +1,28 @@
+footer { 
+    padding: 42px 20px;
+    background: var(--bleu-nuit); 
+    color: #cbd5e1; 
+    font-size: 15px; 
+    text-align: center; 
+}
+footer h2 { 
+    color: white; 
+    font-size: 26px; 
+}
+footer p { 
+    margin-top: 8px; 
+}
+footer .liens-footer { 
+    margin-top: 16px; 
+    font-size: 14px; 
+}
+footer small { 
+    display: block; 
+    margin-top: 22px; 
+    color: #94a3b8; 
+    font-size: 13px; 
+}
+
+footer small + small { 
+    margin-top: 6px; 
+}
