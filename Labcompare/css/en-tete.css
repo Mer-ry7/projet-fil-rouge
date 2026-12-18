@@ -6,59 +6,70 @@ header {
     background: white;
     border-bottom: 1px solid var(--bordure);
 }
-.logo { 
-    font-size: 26px; 
-    font-weight: 800; 
-    color: var(--bleu-nuit); 
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--bleu-nuit);
 }
-.logo span { 
-    color: var(--vert); 
+
+.logo span {
+    color: var(--vert);
 }
-header nav { 
-    display: flex; 
-    flex: 1; 
-    gap: 34px; 
-    margin-left: 64px; 
-    font-size: 15px; 
+
+header nav {
+    display: flex;
+    flex: 1;
+    gap: 34px;
+    margin-left: 64px;
+    font-size: 15px;
 }
-header nav a { 
-    padding: 6px 0; 
-    color: var(--gris); 
-    border-bottom: 3px solid transparent; 
+
+header nav a {
+    padding: 6px 0;
+    color: var(--gris);
+    border-bottom: 3px solid transparent;
 }
-header nav a.actif { 
-    color: var(--bleu-nuit); 
-    font-weight: 700; 
-    border-bottom-color: var(--vert); 
+
+header nav a.actif {
+    color: var(--bleu-nuit);
+    font-weight: 700;
+    border-bottom-color: var(--vert);
 }
-header nav a.lien-labo { 
-    color: var(--vert); 
-    font-weight: 600; 
+
+header nav a.lien-labo {
+    color: var(--vert);
+    font-weight: 600;
 }
-.boutons-header { 
-    display: flex; 
-    gap: 20px; 
-    font-size: 15px; 
+
+.boutons-header {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
 }
-.boutons-header a { 
-    padding: 8px 24px; 
-    font-weight: 600; 
+
+.boutons-header a {
+    padding: 8px 24px;
+    font-weight: 600;
 }
+
 /* telephone */
 @media (max-width: 900px) {
-    header { 
-        flex-wrap: wrap; 
-        height: auto; 
-        padding: 12px var(--marge); 
-        gap: 10px; 
+    header {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 12px var(--marge);
+        gap: 10px;
     }
-    header nav { 
-        order: 3; 
-        width: 100%; 
-        margin-left: 0; 
-        overflow-x: auto; 
+
+    header nav {
+        order: 3;
+        width: 100%;
+        margin-left: 0;
+        overflow-x: auto;
     }
-    .boutons-header { 
-        margin-left: auto; 
+
+    .boutons-header {
+        margin-left: auto;
     }
 }

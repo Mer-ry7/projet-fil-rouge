@@ -52,55 +52,6 @@
     color: #e2e8f0;
 }
 
-/* ---------- RECHERCHE ---------- */
-#recherche {
-    position: relative;
-    margin-top: -60px;
-    padding: 0 var(--marge);
-}
-
-#recherche .carte {
-    padding: 30px 35px 35px;
-}
-
-#recherche h2 {
-    font-size: 24px;
-}
-
-#recherche p {
-    margin: 4px 0 20px;
-    color: var(--gris);
-}
-
-.formulaire-recherche {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr) 180px;
-    gap: 20px;
-    align-items: end;
-}
-
-.champ label {
-    display: block;
-    margin-bottom: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--bleu-nuit);
-}
-
-.champ input,
-.champ select {
-    width: 100%;
-    height: 48px;
-    padding: 0 12px;
-    background: var(--fond);
-    border: 1px solid var(--bordure);
-    border-radius: 10px;
-}
-
-.formulaire-recherche button {
-    height: 48px;
-}
-
 /* ---------- ATOUTS ---------- */
 .atouts {
     display: flex;
@@ -331,8 +282,6 @@
 
 /* ---------- TELEPHONE ---------- */
 @media (max-width: 900px) {
-
-    .formulaire-recherche,
     .rangee {
         grid-template-columns: 1fr;
     }

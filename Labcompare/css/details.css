@@ -1,4 +1,5 @@
-/* ---------- EN-TETE DU LABORATOIRE ---------- */
+/* ---------- LAB HEADER ---------- */
+
 #entete-labo {
     position: relative;
     overflow: hidden;
@@ -20,6 +21,7 @@
 
 #entete-labo h1 {
     font-size: 42px;
+    font-weight: 800;
     line-height: 1.2;
 }
 
@@ -41,13 +43,19 @@
 }
 
 .bouton-contour {
+    display: inline-block;
     padding: 10px 30px;
     border: 2px solid white;
     border-radius: 50px;
     font-weight: 600;
+    text-align: center;
 }
 
-/* la photo a droite de l'en-tete */
+.bouton-contour:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* the photo box on the right of the header */
 .photo-entete {
     position: absolute;
     top: 32px;
@@ -59,7 +67,9 @@
     background: url("../images/lab1.jpg") center / cover rgba(255, 255, 255, 0.14);
 }
 
+
 /* ---------- BADGES ---------- */
+
 .badge {
     display: inline-block;
     padding: 5px 18px;
@@ -68,32 +78,15 @@
     border-radius: 50px;
 }
 
-.badge-oui {
-    background: #d1fae5;
-    color: #047857;
-}
+.badge-oui    { background: #d1fae5; color: #047857; }
+.badge-non    { background: #fee2e2; color: #b91c1c; }
+.badge-bleu   { background: #dbeafe; color: #1d4ed8; }
+.badge-ambre  { background: #fef3c7; color: #b45309; }
+.badge-blanc  { background: white;   color: #047857; }
 
-.badge-non {
-    background: #fee2e2;
-    color: #b91c1c;
-}
 
-.badge-bleu {
-    background: #dbeafe;
-    color: #1d4ed8;
-}
+/* ---------- KEY NUMBERS ---------- */
 
-.badge-ambre {
-    background: #fef3c7;
-    color: #b45309;
-}
-
-.badge-blanc {
-    background: white;
-    color: #047857;
-}
-
-/* ---------- CHIFFRES CLES ---------- */
 .chiffres {
     position: relative;
     margin-top: -24px;
@@ -122,6 +115,7 @@
     display: block;
     color: var(--bleu-nuit);
     font-size: 20px;
+    font-weight: 800;
 }
 
 .chiffre small {
@@ -129,21 +123,21 @@
     font-size: 13px;
 }
 
-/* rond vert avec une icone (aussi utilise dans la carte contact) */
+/* round green icon (also used in the contact card) */
 .icone {
     display: flex;
-    flex: none;
+    flex: 0 0 44px;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     background: var(--vert-clair);
     border-radius: 50%;
 }
 
 .icone svg {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     fill: none;
     stroke: var(--vert);
     stroke-width: 2.5;
@@ -151,7 +145,9 @@
     stroke-linejoin: round;
 }
 
-/* ---------- 2 COLONNES ---------- */
+
+/* ---------- 2 COLUMNS ---------- */
+
 .contenu {
     display: grid;
     grid-template-columns: 1fr 390px;
@@ -172,18 +168,15 @@
     font-size: 22px;
 }
 
-.bloc>p {
-    margin-top: 12px;
-    color: var(--gris);
-}
-
 .titre-bloc {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-/* ---------- ONGLETS ---------- */
+
+/* ---------- TABS ---------- */
+
 .onglets {
     display: flex;
     gap: 30px;
@@ -194,7 +187,12 @@
 .onglets a {
     padding-bottom: 12px;
     color: var(--gris);
+    font-size: 16px;
     border-bottom: 3px solid transparent;
+}
+
+.onglets a:hover {
+    color: var(--vert);
 }
 
 .onglets a.actif {
@@ -203,7 +201,9 @@
     border-bottom-color: var(--vert);
 }
 
+
 /* ---------- PHOTOS ---------- */
+
 .galerie {
     display: grid;
     grid-template-columns: 520px 1fr;
@@ -213,7 +213,9 @@
 
 .photo {
     border-radius: 14px;
-    background: var(--vert-clair) center / cover;
+    background-color: var(--vert-clair);
+    background-position: center;
+    background-size: cover;
 }
 
 .photo-principale {
@@ -229,7 +231,14 @@
     background-image: url("../images/lab1-c.jpg");
 }
 
-/* ---------- A PROPOS ---------- */
+
+/* ---------- ABOUT ---------- */
+
+.bloc > p {
+    margin-top: 12px;
+    color: var(--gris);
+}
+
 .points-forts {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -245,7 +254,7 @@
 
 .ok {
     display: flex;
-    flex: none;
+    flex: 0 0 36px;
     align-items: center;
     justify-content: center;
     width: 36px;
@@ -267,7 +276,9 @@
     font-size: 13px;
 }
 
-/* ---------- ANALYSES ET PRIX ---------- */
+
+/* ---------- TESTS AND PRICES ---------- */
+
 .confirme {
     color: #047857;
     font-size: 13px;
@@ -294,37 +305,32 @@
     color: white;
 }
 
-.recherche {
-    width: 100%;
-    height: 44px;
-    margin-bottom: 16px;
-    padding: 0 16px;
-    background: var(--fond);
-    border: 1px solid var(--bordure);
-    border-radius: 10px;
+
+/* la liste des analyses : chaque rangee est une grille de 5 colonnes */
+.ligne-entete,
+.ligne-test {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 110px;
+    align-items: center;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th {
+.ligne-entete {
     padding: 12px 16px;
     background: var(--bleu-nuit);
+    border-radius: 8px;
     color: white;
     font-size: 13px;
-    text-align: left;
+    font-weight: 600;
 }
 
-td {
+.ligne-test {
     padding: 14px 16px;
     border-bottom: 1px solid var(--bordure);
     color: var(--gris);
     font-size: 14px;
 }
 
-td strong {
+.ligne-test strong {
     display: block;
     color: var(--bleu-nuit);
     font-size: 15px;
@@ -336,20 +342,26 @@ td strong {
     font-weight: 600;
 }
 
-td.prix {
+.ligne-test .prix {
     color: var(--vert);
     font-size: 15px;
     font-weight: 800;
 }
 
 .bouton-comparer {
+    display: inline-block;
     padding: 6px 16px;
     border: 1.5px solid var(--vert);
     border-radius: 50px;
     color: var(--vert);
     font-size: 13px;
     font-weight: 600;
+    text-align: center;
     white-space: nowrap;
+}
+
+.bouton-comparer:hover {
+    background: var(--vert-clair);
 }
 
 .voir-tout {
@@ -360,7 +372,9 @@ td.prix {
     text-align: center;
 }
 
-/* ---------- COLONNE DE DROITE ---------- */
+
+/* ---------- RIGHT COLUMN ---------- */
+
 .carte-reservation {
     padding: 25px;
     background: linear-gradient(90deg, var(--bleu-nuit), var(--vert));
@@ -386,6 +400,7 @@ td.prix {
     padding: 0 12px;
     border: none;
     border-radius: 10px;
+    color: var(--texte);
 }
 
 .carte-reservation .bouton-principal {
@@ -414,18 +429,19 @@ td.prix {
     font-size: 14px;
 }
 
-.horaires strong {
+.horaires li strong {
     color: var(--bleu-nuit);
 }
 
-.horaires .aujourdhui {
+.horaires li.aujourdhui {
     background: #f0fdfa;
     border-radius: 6px;
 }
 
-.horaires .aujourdhui span,
-.horaires .aujourdhui strong {
+.horaires li.aujourdhui span,
+.horaires li.aujourdhui strong {
     color: var(--vert);
+    font-weight: 700;
 }
 
 .horaires .ferme {
@@ -437,6 +453,17 @@ td.prix {
     align-items: center;
     gap: 14px;
     margin-top: 16px;
+}
+
+.ligne-contact .icone {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+}
+
+.ligne-contact .icone svg {
+    width: 18px;
+    height: 18px;
 }
 
 .ligne-contact small {
@@ -465,21 +492,24 @@ td.prix {
 .plan .bouton-blanc {
     padding: 8px 24px;
     font-size: 14px;
+    font-weight: 600;
 }
 
-/* le point vert au milieu du plan */
 .repere {
     position: absolute;
     top: 80px;
-    left: calc(50% - 15px);
-    width: 30px;
-    height: 30px;
+    left: calc(50% - 16px);
+    width: 32px;
+    height: 32px;
     background: var(--vert);
-    border: 8px solid white;
+    border: 10px solid var(--vert);
     border-radius: 50%;
+    box-shadow: inset 0 0 0 4px white;
 }
 
-/* ---------- AUTRES LABORATOIRES ---------- */
+
+/* ---------- NEARBY LABORATORIES ---------- */
+
 #proches {
     padding: 70px var(--marge) 60px;
 }
@@ -487,6 +517,7 @@ td.prix {
 #proches h2 {
     margin-bottom: 30px;
     font-size: 28px;
+    font-weight: 800;
 }
 
 .carte-proche {
@@ -515,17 +546,33 @@ td.prix {
 .prix-proche {
     color: var(--vert);
     font-size: 24px;
+    font-weight: 800;
 }
 
 .lien-details {
     float: right;
     margin-top: 6px;
     color: var(--bleu-nuit);
+    font-size: 14px;
     font-weight: 600;
 }
 
-/* ---------- TELEPHONE ---------- */
-@media (max-width: 900px) {
+.lien-details:hover {
+    color: var(--vert);
+}
+
+
+/* ---------- FOOTER (2 small lines) ---------- */
+
+footer small + small {
+    margin-top: 6px;
+}
+
+
+/* ---------- TABLET AND PHONE ---------- */
+
+@media (max-width: 1000px) {
+
     .photo-entete {
         display: none;
     }
@@ -535,20 +582,17 @@ td.prix {
         padding-bottom: 50px;
     }
 
-    .boutons-labo {
-        flex-wrap: wrap;
+    .chiffres .carte {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px 0;
     }
 
-    .chiffres .carte,
-    .contenu,
-    .points-forts,
-    .rangee {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .chiffre {
+    .chiffre:nth-child(3) {
         border-left: none;
+    }
+
+    .contenu {
+        grid-template-columns: 1fr;
     }
 
     .colonne-droite {
@@ -556,21 +600,52 @@ td.prix {
     }
 
     .galerie {
-        grid-template-columns: 1fr;
-        grid-template-rows: 200px 140px 140px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px 120px;
     }
 
     .photo-principale {
-        grid-row: auto;
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .rangee {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    #entete-labo h1 {
+        font-size: 30px;
+    }
+
+    .boutons-labo {
+        flex-wrap: wrap;
+    }
+
+    .chiffres .carte,
+    .points-forts {
+        grid-template-columns: 1fr;
+    }
+
+    .chiffre {
+        border-left: none;
     }
 
     .onglets {
+        gap: 18px;
         overflow-x: auto;
         white-space: nowrap;
     }
 
-    table {
-        display: block;
+    /* la liste des analyses defile a droite sur telephone */
+    .liste-prix {
         overflow-x: auto;
+    }
+
+    .ligne-entete,
+    .ligne-test {
+        min-width: 600px;
     }
 }

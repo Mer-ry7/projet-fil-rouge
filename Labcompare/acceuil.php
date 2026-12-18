@@ -36,52 +36,7 @@
                 easily.
             </h1>
             <p>Find laboratories near you, compare confirmed prices and discover their services.</p>
-            <a href="#recherche" class="bouton-principal grand">Find a laboratory</a>
-        </section>
-
-        <section id="recherche">
-            <div class="carte">
-                <h2>Search a laboratory</h2>
-                <p>Choose your city and the test you need.</p>
-
-                <form action="index.php#laboratoires" method="GET" class="formulaire-recherche">
-                    <div class="champ">
-                        <label for="ville">City</label>
-                        <input type="text" id="ville" name="ville" placeholder="Ex: Tanger"
-                            value="<?= htmlspecialchars($ville) ?>">
-                    </div>
-
-                    <div class="champ">
-                        <label for="quartier">Neighborhood</label>
-                        <input type="text" id="quartier" name="quartier" placeholder="Ex: Malabata"
-                            value="<?= htmlspecialchars($quartier) ?>">
-                    </div>
-
-                    <div class="champ">
-                        <label for="analyse">Medical test</label>
-                        <select id="analyse" name="analyse">
-                            <option value="">All tests</option>
-                            <?php foreach ($analyses as $analyse): ?>
-                            <option value="<?= htmlspecialchars($analyse['id']) ?>"
-                                <?= $analyse_id == $analyse['id'] ? 'selected' : '' ?>>
-                                <?= htmlspecialchars($analyse['nom']) ?>
-                            </option>
-                            <?php endforeach; ?>
-                        </select>
-                    </div>
-
-                    <div class="champ">
-                        <label for="domicile">Home collection</label>
-                        <select id="domicile" name="domicile">
-                            <option value="">All</option>
-                            <option value="oui" <?= $domicile === 'oui' ? 'selected' : '' ?>>Yes</option>
-                            <option value="non" <?= $domicile === 'non' ? 'selected' : '' ?>>No</option>
-                        </select>
-                    </div>
-
-                    <button type="submit" class="bouton-principal">Search</button>
-                </form>
-            </div>
+            <a href="#laboratoires" class="bouton-principal grand">Find a laboratory</a>
         </section>
 
         <section class="atouts">
@@ -126,10 +81,17 @@
             </div>
         </section>
 
+        <?php
+        // compter les laboratoires
+        $nombre = 0;
+        foreach ($laboratories as $lab) {
+            $nombre = $nombre + 1;
+        }
+        ?>
         <section id="laboratoires">
             <div class="entete-section">
                 <div>
-                    <span class="etiquette claire">Our partners</span>
+                    <span class="etiquette">Our partners</span>
                     <h2>Available laboratories</h2>
                 </div>
                 <p><?= $nombre ?> <?= $nombre == 1 ? 'laboratory' : 'laboratories' ?> found</p>
@@ -137,10 +99,22 @@
 
             <div class="rangee">
                 <?php foreach ($laboratories as $lab): ?>
-                <?php $offre = get_displayed_price($lab, $analyse_id); ?>
+                <?php
+                // premier prix de la liste du laboratoire
+                $offre = null;
+                foreach ($lab['prix'] as $ligne_prix) {
+                    if ($offre == null) {
+                        $offre = $ligne_prix;
+                    }
+                }
+
+                // photo du laboratoire : existe-t-elle dans le dossier images ?
+                $photo_existe = file_exists(__DIR__ . '/images/' . $lab['image']);
+
+                ?>
                 <article class="carte carte-labo">
 
-                    <?php if (has_photo($lab)): ?>
+                    <?php if ($photo_existe): ?>
                     <img src="images/<?= htmlspecialchars($lab['image']) ?>" alt="<?= htmlspecialchars($lab['nom']) ?>"
                         class="photo-labo">
                     <?php else: ?>
@@ -162,10 +136,10 @@
 
                         <?php if ($offre): ?>
                         <div class="boite-prix">
-                            <span class="nom-analyse"><?= htmlspecialchars(get_analysis_name($offre['analyse_id'])) ?></span>
+                            <span class="nom-analyse"><?= htmlspecialchars(get_analysis_name($offre['analyse_id'], $analyses)) ?></span>
                             <div class="ligne-prix">
-                                <strong><?= htmlspecialchars(format_price($offre['prix'])) ?></strong>
-                                <small>Updated <?= htmlspecialchars(get_update_text($offre['date_maj'])) ?></small>
+                                <strong><?= number_format($offre['prix'], 2, '.', '') . ' MAD' ?></strong>
+                                <small>Updated <?= htmlspecialchars($offre['date_maj']) ?></small>
                             </div>
                         </div>
                         <?php endif; ?>
@@ -175,14 +149,12 @@
                 </article>
                 <?php endforeach; ?>
 
-                <?php if ($nombre == 0): ?>
-                <p class="aucun-resultat">No laboratory found. Try changing your search.</p>
-                <?php endif; ?>
+          
             </div>
         </section>
 
         <section id="comment-ca-marche">
-            <span class="etiquette claire">Simple and fast</span>
+            <span class="etiquette">Simple and fast</span>
             <h2>How does it work?</h2>
             <div class="rangee">
                 <div class="etape">
